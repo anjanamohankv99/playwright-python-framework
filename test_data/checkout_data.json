@@ -1,0 +1,13 @@
+{
+  "customer": {
+    "first_name": "John",
+    "last_name": "Smith",
+    "postal_code": "400001"
+  },
+  "product_sets": [
+    ["Sauce Labs Backpack"],
+    ["Sauce Labs Backpack", "Sauce Labs Bike Light"],
+    ["Sauce Labs Bolt T-Shirt", "Sauce Labs Onesie", "Sauce Labs Fleece Jacket"]
+  ],
+  "confirmation_message": "Thank you for your order!"
+}
